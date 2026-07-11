@@ -1,0 +1,9 @@
+project: tokio
+target: fuzz_linked_list
+
+cmds:
+  - cmd: /mayhem/fuzz_linked_list
+    libfuzzer: true
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_linked_list/testsuite

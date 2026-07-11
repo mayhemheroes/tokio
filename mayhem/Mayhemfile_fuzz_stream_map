@@ -1,0 +1,9 @@
+project: tokio
+target: fuzz_stream_map
+
+cmds:
+  - cmd: /mayhem/fuzz_stream_map
+    libfuzzer: true
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_stream_map/testsuite
